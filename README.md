@@ -156,9 +156,9 @@ After seeding, use these credentials to test different roles:
 
 | Role | Email | Password |
 |------|-------|----------|
-| **Admin** | admin@example.com | Admin123! |
-| **Editor** | editor@example.com | Editor123! |
-| **Viewer** | viewer@example.com | Viewer123! |
+| **Admin** | admin@example.com | admin123 |
+| **Editor** | editor@example.com | editor123 |
+| **Viewer** | viewer@example.com | viewer123 |
 
 ## 📡 API Documentation
 
